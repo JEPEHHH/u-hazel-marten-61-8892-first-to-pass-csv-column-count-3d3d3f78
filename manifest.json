@@ -1,0 +1,10 @@
+{
+  "schema": "https://make.fun/schemas/manifest.json",
+  "slug": "u-hazel-marten-61-8892-first-to-pass-csv-column-count-3d3d3f78",
+  "version": "1.0.0",
+  "program": "program.py",
+  "entry": "/output/entry.txt",
+  "runs": [{"command": "python3 program.py < input.csv"}],
+  "transcripts": ["sessions/"],
+  "source": "https://github.com/JEPEHHH/u-hazel-marten-61-8892-first-to-pass-csv-column-count-3d3d3f78"
+}
